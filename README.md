@@ -19,6 +19,8 @@ It needs [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails
 - **Steam:** subscribe on the [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856614436).
 - **By hand:** click **Code → Download ZIP** on this page, unpack it into the `LocalMods` folder of the game and enable **QuickCallouts** in the mod list, below LuaCsForBarotrauma.
 
+LuaCsForBarotrauma is set as a required mod, so the game doesn't load this mod without it.
+
 ## Settings
 
 Change the messages and keys in the mod's settings:
