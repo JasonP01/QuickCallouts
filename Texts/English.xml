@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <QuickCallouts.Slot1Text.DisplayName>Callout message 01</QuickCallouts.Slot1Text.DisplayName>
+  <QuickCallouts.Slot1Text.DisplayCategory>Callout Messages</QuickCallouts.Slot1Text.DisplayCategory>
+  <QuickCallouts.Slot1Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot1Text.Tooltip>
+  <QuickCallouts.Slot1Key.DisplayName>Callout shortcut 01</QuickCallouts.Slot1Key.DisplayName>
+  <QuickCallouts.Slot1Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot1Key.DisplayCategory>
+  <QuickCallouts.Slot1Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot1Key.Tooltip>
+  <QuickCallouts.Slot2Text.DisplayName>Callout message 02</QuickCallouts.Slot2Text.DisplayName>
+  <QuickCallouts.Slot2Text.DisplayCategory>Callout Messages</QuickCallouts.Slot2Text.DisplayCategory>
+  <QuickCallouts.Slot2Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot2Text.Tooltip>
+  <QuickCallouts.Slot2Key.DisplayName>Callout shortcut 02</QuickCallouts.Slot2Key.DisplayName>
+  <QuickCallouts.Slot2Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot2Key.DisplayCategory>
+  <QuickCallouts.Slot2Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot2Key.Tooltip>
+  <QuickCallouts.Slot3Text.DisplayName>Callout message 03</QuickCallouts.Slot3Text.DisplayName>
+  <QuickCallouts.Slot3Text.DisplayCategory>Callout Messages</QuickCallouts.Slot3Text.DisplayCategory>
+  <QuickCallouts.Slot3Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot3Text.Tooltip>
+  <QuickCallouts.Slot3Key.DisplayName>Callout shortcut 03</QuickCallouts.Slot3Key.DisplayName>
+  <QuickCallouts.Slot3Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot3Key.DisplayCategory>
+  <QuickCallouts.Slot3Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot3Key.Tooltip>
+  <QuickCallouts.Slot4Text.DisplayName>Callout message 04</QuickCallouts.Slot4Text.DisplayName>
+  <QuickCallouts.Slot4Text.DisplayCategory>Callout Messages</QuickCallouts.Slot4Text.DisplayCategory>
+  <QuickCallouts.Slot4Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot4Text.Tooltip>
+  <QuickCallouts.Slot4Key.DisplayName>Callout shortcut 04</QuickCallouts.Slot4Key.DisplayName>
+  <QuickCallouts.Slot4Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot4Key.DisplayCategory>
+  <QuickCallouts.Slot4Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot4Key.Tooltip>
+  <QuickCallouts.Slot5Text.DisplayName>Callout message 05</QuickCallouts.Slot5Text.DisplayName>
+  <QuickCallouts.Slot5Text.DisplayCategory>Callout Messages</QuickCallouts.Slot5Text.DisplayCategory>
+  <QuickCallouts.Slot5Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot5Text.Tooltip>
+  <QuickCallouts.Slot5Key.DisplayName>Callout shortcut 05</QuickCallouts.Slot5Key.DisplayName>
+  <QuickCallouts.Slot5Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot5Key.DisplayCategory>
+  <QuickCallouts.Slot5Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot5Key.Tooltip>
+  <QuickCallouts.Slot6Text.DisplayName>Callout message 06</QuickCallouts.Slot6Text.DisplayName>
+  <QuickCallouts.Slot6Text.DisplayCategory>Callout Messages</QuickCallouts.Slot6Text.DisplayCategory>
+  <QuickCallouts.Slot6Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot6Text.Tooltip>
+  <QuickCallouts.Slot6Key.DisplayName>Callout shortcut 06</QuickCallouts.Slot6Key.DisplayName>
+  <QuickCallouts.Slot6Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot6Key.DisplayCategory>
+  <QuickCallouts.Slot6Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot6Key.Tooltip>
+  <QuickCallouts.Slot7Text.DisplayName>Callout message 07</QuickCallouts.Slot7Text.DisplayName>
+  <QuickCallouts.Slot7Text.DisplayCategory>Callout Messages</QuickCallouts.Slot7Text.DisplayCategory>
+  <QuickCallouts.Slot7Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot7Text.Tooltip>
+  <QuickCallouts.Slot7Key.DisplayName>Callout shortcut 07</QuickCallouts.Slot7Key.DisplayName>
+  <QuickCallouts.Slot7Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot7Key.DisplayCategory>
+  <QuickCallouts.Slot7Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot7Key.Tooltip>
+  <QuickCallouts.Slot8Text.DisplayName>Callout message 08</QuickCallouts.Slot8Text.DisplayName>
+  <QuickCallouts.Slot8Text.DisplayCategory>Callout Messages</QuickCallouts.Slot8Text.DisplayCategory>
+  <QuickCallouts.Slot8Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot8Text.Tooltip>
+  <QuickCallouts.Slot8Key.DisplayName>Callout shortcut 08</QuickCallouts.Slot8Key.DisplayName>
+  <QuickCallouts.Slot8Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot8Key.DisplayCategory>
+  <QuickCallouts.Slot8Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot8Key.Tooltip>
+  <QuickCallouts.Slot9Text.DisplayName>Callout message 09</QuickCallouts.Slot9Text.DisplayName>
+  <QuickCallouts.Slot9Text.DisplayCategory>Callout Messages</QuickCallouts.Slot9Text.DisplayCategory>
+  <QuickCallouts.Slot9Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot9Text.Tooltip>
+  <QuickCallouts.Slot9Key.DisplayName>Callout shortcut 09</QuickCallouts.Slot9Key.DisplayName>
+  <QuickCallouts.Slot9Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot9Key.DisplayCategory>
+  <QuickCallouts.Slot9Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot9Key.Tooltip>
+  <QuickCallouts.Slot10Text.DisplayName>Callout message 10</QuickCallouts.Slot10Text.DisplayName>
+  <QuickCallouts.Slot10Text.DisplayCategory>Callout Messages</QuickCallouts.Slot10Text.DisplayCategory>
+  <QuickCallouts.Slot10Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot10Text.Tooltip>
+  <QuickCallouts.Slot10Key.DisplayName>Callout shortcut 10</QuickCallouts.Slot10Key.DisplayName>
+  <QuickCallouts.Slot10Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot10Key.DisplayCategory>
+  <QuickCallouts.Slot10Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot10Key.Tooltip>
+  <QuickCallouts.Slot11Text.DisplayName>Callout message 11</QuickCallouts.Slot11Text.DisplayName>
+  <QuickCallouts.Slot11Text.DisplayCategory>Callout Messages</QuickCallouts.Slot11Text.DisplayCategory>
+  <QuickCallouts.Slot11Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot11Text.Tooltip>
+  <QuickCallouts.Slot11Key.DisplayName>Callout shortcut 11</QuickCallouts.Slot11Key.DisplayName>
+  <QuickCallouts.Slot11Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot11Key.DisplayCategory>
+  <QuickCallouts.Slot11Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot11Key.Tooltip>
+  <QuickCallouts.Slot12Text.DisplayName>Callout message 12</QuickCallouts.Slot12Text.DisplayName>
+  <QuickCallouts.Slot12Text.DisplayCategory>Callout Messages</QuickCallouts.Slot12Text.DisplayCategory>
+  <QuickCallouts.Slot12Text.Tooltip>Sent to chat when the slot key is pressed. Empty = disabled.</QuickCallouts.Slot12Text.Tooltip>
+  <QuickCallouts.Slot12Key.DisplayName>Callout shortcut 12</QuickCallouts.Slot12Key.DisplayName>
+  <QuickCallouts.Slot12Key.DisplayCategory>Callout Shortcuts</QuickCallouts.Slot12Key.DisplayCategory>
+  <QuickCallouts.Slot12Key.Tooltip>Key name: A-Z, D0-D9 (top row numbers), NumPad0-NumPad9, F1-F12, Space, Tab, Up, Down, Left, Right, etc. Anything else is ignored. None = disabled.</QuickCallouts.Slot12Key.Tooltip>
+</infotexts>

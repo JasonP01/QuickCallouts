@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Settings>
+    <Setting Name="Slot1Text" Type="string" Value="Enemy at 7/8" />
+    <Setting Name="Slot2Text" Type="string" Value="Enemy at 6" />
+    <Setting Name="Slot3Text" Type="string" Value="Enemy at 4/5" />
+    <Setting Name="Slot4Text" Type="string" Value="Enemy at 9" />
+    <Setting Name="Slot5Text" Type="string" Value="Enemy inside the sub!" />
+    <Setting Name="Slot6Text" Type="string" Value="Enemy at 3" />
+    <Setting Name="Slot7Text" Type="string" Value="Enemy at 10/11" />
+    <Setting Name="Slot8Text" Type="string" Value="Enemy at 12" />
+    <Setting Name="Slot9Text" Type="string" Value="Enemy at 1/2" />
+    <Setting Name="Slot10Text" Type="string" Value="" />
+    <Setting Name="Slot11Text" Type="string" Value="" />
+    <Setting Name="Slot12Text" Type="string" Value="" />
+    <Setting Name="Slot1Key" Type="string" Value="NumPad1" />
+    <Setting Name="Slot2Key" Type="string" Value="NumPad2" />
+    <Setting Name="Slot3Key" Type="string" Value="NumPad3" />
+    <Setting Name="Slot4Key" Type="string" Value="NumPad4" />
+    <Setting Name="Slot5Key" Type="string" Value="NumPad5" />
+    <Setting Name="Slot6Key" Type="string" Value="NumPad6" />
+    <Setting Name="Slot7Key" Type="string" Value="NumPad7" />
+    <Setting Name="Slot8Key" Type="string" Value="NumPad8" />
+    <Setting Name="Slot9Key" Type="string" Value="NumPad9" />
+    <Setting Name="Slot10Key" Type="string" Value="None" />
+    <Setting Name="Slot11Key" Type="string" Value="None" />
+    <Setting Name="Slot12Key" Type="string" Value="None" />
+  </Settings>
+</Configuration>
